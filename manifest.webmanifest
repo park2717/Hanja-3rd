@@ -1,0 +1,17 @@
+{
+  "name": "박도영의 한자3급 플래시카드",
+  "short_name": "도영 한자3급",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F6F7F9",
+  "theme_color": "#0284C7",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
